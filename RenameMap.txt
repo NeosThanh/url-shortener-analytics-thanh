@@ -1,0 +1,15 @@
+.gitignore -> Gitignore
+docs/sql/001_initial.sql -> docs/sql/001Initial.sql
+link-analytics-last-7d-2026-04-14.csv -> LinkAnalyticsLast7d20260414.csv
+web/.env.local.example -> web/EnvLocal.example
+web/.gitignore -> web/Gitignore
+web/src/app/dashboard/create-link-form.tsx -> web/src/app/dashboard/CreateLinkForm.tsx
+web/src/app/login/login-form.tsx -> web/src/app/login/LoginForm.tsx
+web/src/app/register/register-form.tsx -> web/src/app/register/RegisterForm.tsx
+web/src/components/home/home-landing.tsx -> web/src/components/home/HomeLanding.tsx
+web/src/components/site-header.tsx -> web/src/components/SiteHeader.tsx
+web/src/components/theme-provider.tsx -> web/src/components/ThemeProvider.tsx
+web/src/components/theme-toggle.tsx -> web/src/components/ThemeToggle.tsx
+web/src/lib/dashboard/date-range.ts -> web/src/lib/dashboard/DateRange.ts
+web/src/lib/dashboard/per-link-export.ts -> web/src/lib/dashboard/PerLinkExport.ts
+web/src/lib/links/reserved-slugs.ts -> web/src/lib/links/ReservedSlugs.ts
